@@ -20,30 +20,46 @@ export default function Home() {
         target: '#n8n-chat',
         mode: 'fullscreen',
         showWelcomeScreen: false,
-        initialMessages: ["Salam! Ana l’assistant dyal had site. Sowlni 3la ay ma3louma kat9elleb 3liha."],
+        initialMessages: ["Salam! Ana 3abdl7a9 lm9awd. Sowlni 3la ay ma3louma bghiti."],
         i18n: {
           en: {
-            title: 'Nora',
-            subtitle: 'AI website assistant',
+            title: '3abdl7a9 lm9awd',
+            subtitle: 'Online / ready to help',
             footer: 'Powered by Gemini + n8n',
-            getStarted: 'New conversation',
-            inputPlaceholder: 'Ktəb sou2alek hna...'
+            getStarted: 'Start talking',
+            inputPlaceholder: 'Kteb sou2alek hna...'
           }
         }
       });
     `;
     document.body.appendChild(script);
-
-    return () => {
-      style.remove();
-      script.remove();
-    };
+    return () => { style.remove(); script.remove(); };
   }, []);
 
   return (
     <main className="shell">
-      <section className="chat-card" aria-label="Nora AI website assistant">
-        <div id="n8n-chat" />
+      <div className="noise" aria-hidden="true" />
+      <section className="experience">
+        <aside className="brand-panel">
+          <div className="brand-top">
+            <div className="mark">7</div>
+            <span>AI / 2026</span>
+          </div>
+          <div className="brand-copy">
+            <p className="eyebrow"><i /> YOUR DIGITAL SIDEKICK</p>
+            <h1>3abdl7a9<br /><em>lm9awd</em></h1>
+            <p className="tagline">Sowl. Fhem. W khelli l&apos;khadma 3lih.</p>
+          </div>
+          <div className="brand-bottom">
+            <div><strong>24/7</strong><span>always online</span></div>
+            <div><strong>AI</strong><span>Gemini powered</span></div>
+            <p><i /> SYSTEM ACTIVE</p>
+          </div>
+        </aside>
+        <section className="chat-card" aria-label="3abdl7a9 lm9awd AI assistant">
+          <div className="mobile-brand"><span className="mark">7</span><b>3abdl7a9 lm9awd</b></div>
+          <div id="n8n-chat" />
+        </section>
       </section>
     </main>
   );
