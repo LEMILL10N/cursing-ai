@@ -4,6 +4,11 @@ A polished, full-screen AI chat interface powered by an n8n webhook and Gemini. 
 
 The assistant has an intentionally aggressive, unfiltered personality: it speaks casually, can be blunt, and may curse. It is designed as an entertaining Moroccan Darija sidekick rather than a formal customer-support bot.
 
+## TEST
+you can try it here
+https://nora-n8n-chat.wiryloon18.chatgpt.site/
+
+
 ## Features
 
 - Dark, neon-accented chat experience
@@ -50,6 +55,6 @@ npm run lint      # run ESLint
 - `tests/` — rendered HTML smoke test
 - `.openai/hosting.json` — optional OpenAI Sites hosting configuration
 
-## License
+
 
 No license has been specified yet.
