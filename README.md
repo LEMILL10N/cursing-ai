@@ -2,12 +2,15 @@
 
 A polished, full-screen AI chat interface powered by an n8n webhook and Gemini. The UI is built with Next.js/React and `@n8n/chat`, with a responsive layout that works on desktop and mobile.
 
+The assistant has an intentionally aggressive, unfiltered personality: it speaks casually, can be blunt, and may curse. It is designed as an entertaining Moroccan Darija sidekick rather than a formal customer-support bot.
+
 ## Features
 
 - Dark, neon-accented chat experience
 - Responsive desktop and mobile layouts
 - n8n webhook integration through the official chat widget
 - Custom welcome message, labels, colors, and typography
+- Aggressive, informal assistant persona with Moroccan Darija flavor
 - Vinext/Cloudflare-compatible build setup
 
 ## Requirements
